@@ -1,0 +1,35 @@
+[33mcommit d05f0e4faefca63a17c3ccebbee5bf7a439ff5d2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Wed Dec 16 15:03:03 2026 +0200
+
+    Apply changes2 by stash at 16/12/2026
+
+[33mcommit 78a87397c57c57bd3245c26ef2e82435084b1e74[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Tue Dec 15 17:21:26 2026 +0200
+
+    add a new file_2
+
+[33mcommit 750d01cb1a9dcc2c86b52c98b82f9f1261be4de9[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Tue Dec 15 17:16:11 2026 +0200
+
+    Add .gitignore
+
+[33mcommit 0ef40f7f81642d484ea6842a8a4187f317fb32f9[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Tue Dec 15 17:01:45 2026 +0200
+
+    Update notes and plans
+
+[33mcommit e478aec5c39dd0e9151703e63f12fedf96e01e74[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Tue Dec 1 15:06:18 2026 +0200
+
+    Add new_file
+
+[33mcommit 19e9373d0105e6a475b620d4b01ed1a16ea140a8[m
+Author: SergioChernyshov <chern777888@gmail.com>
+Date:   Tue Dec 1 14:52:41 2026 +0200
+
+    Initial commit_1
