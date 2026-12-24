@@ -1,3 +1,6 @@
+git clone <repo-url> - клонує віддалений репозиторій тобі на комп'ютер
+code . - відкриває VSCode в поточній директорії
+
 cd "F:/DA/Git Hub/che-notes"
 git status
 
@@ -13,3 +16,5 @@ git log -n 2
 
 git stash save "my-comment"
 git stash pop
+
+
