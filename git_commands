@@ -17,4 +17,6 @@ git log -n 2
 git stash save "my-comment"
 git stash pop
 
+git branch
+git switch name-branch
 
