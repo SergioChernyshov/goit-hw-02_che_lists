@@ -1,9 +1,15 @@
 cd "F:/DA/Git Hub/che-notes"
 git status
+
 git add -A
+
 git commit -m "add a new ...."
 git commit --amend --no-edit
+
+git push --force-with-lease
 
 git log --format="%h %ad %s" --date=short -n 5
 git log -n 2 
 
+git stash save "my-comment"
+git stash pop
